@@ -11,20 +11,3 @@ Working repository for CPLD implementation in the context of BMS control: https:
 More information about the global project here: https://www.overleaf.com/8144512892ybrzztqnfcqb
 
 --- 
-
-## Actual progress:
-
-- [x] Determine switches sequence for each configuration
-- [x] State machine diagram
-- [x] VHDL Code
-- [x] 
-- [ ] 
-
-
-
---- 
-
-## High level architecture
-
-
---- 
